@@ -11,7 +11,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["jsonschema>=4.18", "cryptography>=42"]
-keywords = ["biosecurity", "dna-synthesis", "screening", "json-schema", "ed25519"]
+keywords = ["dna-synthesis-screening", "biosecurity", "dna-synthesis", "screening", "json-schema", "ed25519"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Environment :: Console",
@@ -28,8 +28,11 @@ test = ["pytest>=8"]
 receipt-validate = "receipt_spec.cli:main"
 
 [project.urls]
-Homepage = "https://phylaxus.com/trust"
+Homepage = "https://phylaxus.com/open-source/"
+Documentation = "https://github.com/Phylaxus/biosec-receipt-spec#readme"
 Source = "https://github.com/Phylaxus/biosec-receipt-spec"
+Issues = "https://github.com/Phylaxus/biosec-receipt-spec/issues"
+"Technical report" = "https://doi.org/10.5281/zenodo.25198153"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/receipt_spec"]

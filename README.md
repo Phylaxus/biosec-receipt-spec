@@ -35,10 +35,10 @@ it. The receipt itself never contains the sequence.
 
 | | |
 | --- | --- |
-| [`SPEC.md`](SPEC.md) | The format: members, sequence hash, ledger binding, how to produce and verify a receipt. |
-| [`schema/v1/`](schema/v1/screening-receipt.schema.json) | JSON Schema 2020-12. Use it directly from any language. |
-| [`src/receipt_spec/`](src/receipt_spec) | Reference validator in Python, with the `receipt-validate` command. |
-| [`examples/`](examples) | Valid and invalid receipts, signed with a published test key. |
+| [`SPEC.md`](https://github.com/Phylaxus/biosec-receipt-spec/blob/main/SPEC.md) | The format: members, sequence hash, ledger binding, how to produce and verify a receipt. |
+| [`schema/v1/`](https://github.com/Phylaxus/biosec-receipt-spec/blob/main/schema/v1/screening-receipt.schema.json) | JSON Schema 2020-12. Use it directly from any language. |
+| [`src/receipt_spec/`](https://github.com/Phylaxus/biosec-receipt-spec/tree/main/src/receipt_spec) | Reference validator in Python, with the `receipt-validate` command. |
+| [`examples/`](https://github.com/Phylaxus/biosec-receipt-spec/tree/main/examples) | Valid and invalid receipts, signed with a published test key. |
 
 ## Validate
 

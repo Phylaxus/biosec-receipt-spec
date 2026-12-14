@@ -1,0 +1,42 @@
+{
+  "receipt": "phylaxus-screening-receipt/1",
+  "verdict": "CLEAR",
+  "seq_hash": "3a478f8f1fd17e80f007d8556f29b8d213c1c7d3c082aaec976c2fb87688a933",
+  "engine_version": "1.0.0",
+  "policy_version": "p3",
+  "degraded": false,
+  "order": {
+    "order_id": "ord_5f0c2a9e41b7d386",
+    "order_ref": "SO-20417",
+    "customer": "cust-42"
+  },
+  "related_receipts": [
+    {
+      "schema": "phylaxus-ledger-receipt/1",
+      "origin": "phylaxus.com/log/inst_861bea2709adf43a",
+      "seq": 4181,
+      "leaf_hash": "2665db8a38368d99309b4ca7e28e3467aec98e7c31577c64ee590bc515673ea9",
+      "ts": "2027-03-02T14:06:00.120Z",
+      "type": "order.received",
+      "signature": "bFOo5HL++TJxbY4LtD2ene5oXcPR9DQnwjPnFfapwCDMLtEzfIFGaRryz9INb2AH6NKTatQ8OrTDk0LwVOVTBA=="
+    },
+    {
+      "schema": "phylaxus-ledger-receipt/1",
+      "origin": "phylaxus.com/log/inst_861bea2709adf43a",
+      "seq": 4182,
+      "leaf_hash": "b0b79c0323c326ee7d5619660795267fa46dc0ca6109fb40a8b3d514ecb0ce0a",
+      "ts": "2027-03-02T14:06:00.410Z",
+      "type": "order.kyc_status",
+      "signature": "/Js6nFWKjxNX3RDxRkHVxvnR9zCsQUy3M6D5tn6l8hJEfbTrwIYu5k39gcx22UkUEWbV9EYTacEV6jwLCL+ZBQ=="
+    }
+  ],
+  "ledger_receipt": {
+    "schema": "phylaxus-ledger-receipt/1",
+    "origin": "phylaxus.com/log/inst_861bea2709adf43a",
+    "seq": 4183,
+    "leaf_hash": "abf8ad54133afcba13fe228309efbcd876cb0782fd8ed730700e5f588408cbdc",
+    "ts": "2027-03-02T14:06:01.902Z",
+    "type": "screening.result",
+    "signature": "ZNYkYz55UcZE5AElXkPJMUVdSrUe0dwtH3xFaP7ry5jftPmMG8irIsbgSejNRin5j6LIFqS4SF521Eoz9v/LDg=="
+  }
+}

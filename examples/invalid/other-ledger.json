@@ -1,0 +1,17 @@
+{
+  "receipt": "phylaxus-screening-receipt/1",
+  "verdict": "CLEAR",
+  "seq_hash": "beb743ee5cecb20a6d32252c0ee2fd58fa60d80db0ee15609a8cfdd7044d9d6b",
+  "engine_version": "1.0.0",
+  "policy_version": "p3",
+  "degraded": false,
+  "ledger_receipt": {
+    "schema": "phylaxus-ledger-receipt/1",
+    "origin": "phylaxus.com/log/inst_e4ca0888fb3a6714",
+    "seq": 4180,
+    "leaf_hash": "49f35562f7c16b1f801795e067c9364a14785eaa10f8b9c9258964877b11aac2",
+    "ts": "2027-03-02T14:07:10.004Z",
+    "type": "screening.result",
+    "signature": "FQQdXcgClAclZxA47Zgq/JQvuGgAgt6U9HlFsSFn05k2CT3Jmo05MNEPfYgR3vVMf1YVY+dWD8No5ZCe9OuSCw=="
+  }
+}

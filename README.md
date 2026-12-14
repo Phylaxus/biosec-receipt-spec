@@ -1,6 +1,7 @@
 # biosec-receipt-spec
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25200071.svg)](https://doi.org/10.5281/zenodo.25200071)
+[![PyPI](https://img.shields.io/pypi/v/phylaxus-receipt-spec)](https://pypi.org/project/phylaxus-receipt-spec/)
 
 Part of the open formats published by [Phylaxus](https://phylaxus.com/open-source/).
 
@@ -43,7 +44,7 @@ it. The receipt itself never contains the sequence.
 ## Validate
 
 ```bash
-pipx install git+https://github.com/Phylaxus/biosec-receipt-spec
+pipx install phylaxus-receipt-spec
 ```
 
 ```console

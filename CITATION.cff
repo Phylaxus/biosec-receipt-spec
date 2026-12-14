@@ -6,6 +6,7 @@ abstract: "An open format for proving that a DNA synthesis order was screened wi
 authors:
   - family-names: Soliman
     given-names: Ziad
+    orcid: "https://orcid.org/0009-0002-0024-7145"
     affiliation: Phylaxus
 version: 1.0.0
 date-released: 2026-12-14
@@ -28,6 +29,7 @@ references:
     authors:
       - family-names: Soliman
         given-names: Ziad
+        orcid: "https://orcid.org/0009-0002-0024-7145"
         affiliation: Phylaxus
     year: 2026
     doi: 10.5281/zenodo.25198153

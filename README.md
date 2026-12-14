@@ -1,6 +1,8 @@
 # biosec-receipt-spec
 
-https://phylaxus.com/open-source
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25200071.svg)](https://doi.org/10.5281/zenodo.25200071)
+
+Part of the open formats published by [Phylaxus](https://phylaxus.com/open-source/).
 
 An open format for proving that a DNA synthesis order was screened, without
 disclosing the sequence.
@@ -101,6 +103,19 @@ python tools/make_examples.py
 ```
 
 CI regenerates them and fails if the result differs from what is committed.
+
+## Citation
+
+Cite this software as:
+
+> Soliman, Z. (2026). *biosec-receipt-spec* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25200072
+
+`https://doi.org/10.5281/zenodo.25200071` always resolves to the latest release.
+The format and its verification are described in:
+
+> Soliman, Z. (2026). *Verifiable Nucleic Acid Synthesis Screening Without Sequence Egress: Offline Synthesis Permits and Tamper-Evident Audit Ledgers*. Technical report, version 1.0. Zenodo. https://doi.org/10.5281/zenodo.25198153
+
+`CITATION.cff` holds the same metadata in machine-readable form.
 
 ## License
 

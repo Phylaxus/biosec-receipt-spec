@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "biosec-receipt-spec: screening receipt format, version 1"
+abstract: "An open format for proving that a DNA synthesis order was screened without disclosing the sequence. A screening receipt names the verdict, identifies the sequence by its SHA-256 hash and carries the signed receipt of the matching entry in the provider's audit ledger. Includes a JSON Schema, a reference validator and test fixtures."
+authors:
+  - family-names: Soliman
+    given-names: Ziad
+    affiliation: Phylaxus
+version: 1.0.0
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25200071
+license: MIT
+repository-code: "https://github.com/Phylaxus/biosec-receipt-spec"
+url: "https://phylaxus.com/open-source/"
+keywords:
+  - "screening receipt"
+  - "JSON Schema"
+  - "SHA-256"
+  - "Ed25519"
+  - "DNA synthesis screening"
+  - "biosecurity"
+  - "AB 1864"
+  - "NSTM-6"
+references:
+  - type: report
+    title: "Verifiable Nucleic Acid Synthesis Screening Without Sequence Egress: Offline Synthesis Permits and Tamper-Evident Audit Ledgers"
+    authors:
+      - family-names: Soliman
+        given-names: Ziad
+        affiliation: Phylaxus
+    year: 2026
+    doi: 10.5281/zenodo.25198153
+    url: "https://doi.org/10.5281/zenodo.25198153"
